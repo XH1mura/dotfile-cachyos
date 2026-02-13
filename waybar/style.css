@@ -1,0 +1,75 @@
+@import "theme.css";
+
+* {
+    font-family: "JetBrainsMono Nerd Font";
+    font-size: 13px;
+    border: none;
+    border-radius: 0;
+}
+
+window#waybar {
+    background: transparent;
+}
+
+#bluetooth {
+    color: @blue;
+    padding: 0 12px;
+    margin: 4px 4px;
+    background: @bg;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#bluetooth.connected {
+    color: @magenta;
+}
+
+#bluetooth:hover {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+#custom-appmenu, #cpu, #memory, #workspaces, #window, #network, #pulseaudio, #custom-theme, #clock, #tray, #custom-exit {
+    background: @bg;
+    color: @fg;
+    padding: 0 12px;
+    margin: 4px 4px;
+    border-radius: 12px;
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+#workspaces button {
+    padding: 0 6px;
+    color: rgba(255, 255, 255, 0.3);
+    border-radius: 10px;
+    transition: all 0.3s ease;
+}
+
+#workspaces button:hover {
+    background: rgba(255, 255, 255, 0.15);
+    color: @cyan;
+    box-shadow: inherit;
+    text-shadow: none;
+}
+
+#workspaces button.active {
+    color: @magenta;
+    background: rgba(255, 255, 255, 0.1); 
+    border-radius: 10px;
+}
+
+#custom-cava {
+    font-family: "Symbols Nerd Font", "monospace";
+    font-size: 16px;
+    color: #cba6f7; /* Цвет баров */
+    background: rgba(0, 0, 0, 0.2);
+    padding: 0 10px;
+    margin: 4px 4px;
+    border-radius: 8px;
+    min-width: 80px; 
+}
+
+#custom-appmenu { color: @blue; font-size: 16px; }
+#clock { color: @cyan; font-weight: bold; }
+#custom-theme { color: @magenta; }
+#custom-exit { color: #ff5555; }
+

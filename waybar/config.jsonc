@@ -1,0 +1,70 @@
+{
+    "layer": "top",
+    "position": "top",
+    "height": 34,
+    "margin-top": 6,
+    "margin-left": 10,
+    "margin-right": 10,
+    "spacing": 0,
+
+    "modules-left": ["custom/appmenu", "custom/cava", "cpu", "memory", "hyprland/window"],
+    "modules-center": ["hyprland/workspaces"],
+    "modules-right": ["network", "pulseaudio", "custom/theme", "clock", "tray", "custom/exit", "bluetooth"],
+
+    "custom/cava": {
+        "format": "{}",
+        "exec": "~/.config/waybar/cava.sh",
+        "restart-interval": 1,
+        "tooltip": false
+    },
+
+    "hyprland/workspaces": {
+        "disable-scroll": true,
+        "all-outputs": true,
+        "active-only": false,
+        "format": "{icon}",
+        "format-icons": {
+            "active": "󰮯",
+            "default": "󰊠"
+        }
+    },
+
+    // ... (остальные модули оставляем без изменений)
+    "hyprland/window": {
+        "format": "{}",
+        "max-length": 30,
+        "rewrite": { "": "Hyprland" }
+    },
+
+    "custom/appmenu": {
+        "format": "󰣇",
+        "on-click": "rofi -show drun"
+    },
+
+    "network": {
+    "format-wifi": "",
+    "format-disconnected": "󰤮",
+    "on-click": "kitty -e nmtui"
+    },
+
+    "pulseaudio": {
+        "format": "{icon}  {volume}%",
+        "format-icons": { "default": ["", "", ""] },
+        "on-click": "pavucontrol"
+    },
+
+    "custom/theme": {
+        "format": "󱥒", 
+        "on-click": "~/.config/waybar/themeswitcher.sh"
+    },
+    "clock": { "format": "󱑂 {:%H:%M}" },
+    "tray": { "spacing": 10 },
+    "custom/exit": { "format": "", "on-click": "wlogout" 
+    },
+    "bluetooth": {
+        "format": "󰂯",
+        "format-disabled": "󰂲", 
+        "format-connected": "󰂱",
+        "on-click": "blueman-manager" 
+    }
+}

@@ -1,0 +1,101 @@
+* {
+    bg-col:        #1a1b26;
+    bg-col-light:  #16161e;
+    border-col:    #7aa2f7;
+    selected-col:  #7aa2f7;
+    blue:          #7aa2f7;
+    fg-col:        #c0caf5;
+    fg-col2:       #f7768e;
+    grey:          #565f89;
+
+    font: "JetBrainsMono Nerd Font 14";
+}
+
+/* ================= WINDOW ================= */
+window {
+    width: 62%;
+    height: 58%;
+    background-color: @bg-col;
+    border: 3px;
+    border-color: @border-col;
+    border-radius: 16px;
+    padding: 16px;
+    location: center;
+}
+
+
+/* ================= MAIN ================= */
+mainbox {
+    spacing: 20px;
+    background-color: transparent;
+}
+
+/* ================= INPUT ================= */
+inputbar {
+    children: [entry];
+    background-color: @bg-col-light;
+    border-radius: 12px;
+    padding: 14px;
+}
+
+entry {
+    placeholder: "Search apps...";
+    text-color: @fg-col;
+    background-color: transparent;
+    padding: 10px;
+}
+
+/* ================= LIST ================= */
+listview {
+    columns: 3;
+    lines: 4;
+    spacing: 14px;
+    padding: 8px;
+    background-color: transparent;
+}
+
+
+/* ================= ELEMENT ================= */
+
+listview {
+    columns: 3;
+    lines: 4;
+    spacing: 18px;
+    padding: 10px;
+    background-color: transparent;
+}
+
+element {
+    orientation: vertical;
+    background-color: #16161e;
+    border-radius: 14px;
+    padding: 14px;
+    spacing: 8px;
+}
+
+element-icon {
+    size: 34px;
+    horizontal-align: 0.5;
+    background-color: transparent;
+}
+
+element-text {
+    horizontal-align: 0.5;
+    vertical-align: 0.5;
+    text-color: @fg-col;
+    background-color: transparent;
+}
+
+element selected {
+    background-color: @selected-col;
+}
+
+element selected element-text {
+    text-color: @bg-col;
+}
+
+
+/* ================= MODE SWITCHER ================= */
+mode-switcher {
+    enabled: false;
+}
